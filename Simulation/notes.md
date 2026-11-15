@@ -4,9 +4,10 @@ This section contains problems solved using simulation, circular traversal, and 
 
 ## Problems
 
-| Problem | Problem Name | Pattern |
-|---------|--------------|---------|
-| 1823 | Find the Winner of the Circular Game | Simulation + Circular Traversal |
+| Problem | Problem Name                         | Pattern                         |
+|---------|--------------------------------------|---------------------------------|
+| 1823    | Find the Winner of the Circular Game | Simulation + Circular Traversal |
+| 342     | Power of Four                        | Math + Iteration                |
 
 ---
 
@@ -22,13 +23,24 @@ This section contains problems solved using simulation, circular traversal, and 
 - Reset the counter after each elimination.
 - Continue until only one player remains and return the winner's 1-based position.
 
+## Math + Iteration
+- LC 342 – Power of Four
+
+**Learning**
+- A power of four must be a positive integer.
+- Repeatedly divide the number by 4 while it is completely divisible by 4.
+- If the final result becomes 1, the number is a power of four.
+- Handle zero and negative numbers separately.
+- Use a while loop to eliminate repeated factors of 4.
+
 ---
 
 ## Complexity Summary
 
 | Problem | Time Complexity | Space Complexity |
 |---------|-----------------|------------------|
-| LC 1823 | O(n × k) | O(n) |
+| LC 1823 | O(n × k)        | O(n)             |
+| LC 342  | O(log4 n)       | O(1)             |
 
 ---
 
