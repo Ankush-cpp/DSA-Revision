@@ -16,6 +16,7 @@ A collection of classic **Arrays & Strings** problems solved during my DSA revis
 | 2865     | Beautiful Towers I                  | Peak Enumeration + Greedy      |
 | 1961 | Check If String Is a Prefix of Array | String Concatenation |
 | 581 | Shortest Unsorted Continuous Subarray | Two Pointers + Min-Max Traversal |
+| 3794 | Reverse String Prefix | String Manipulation + Simulation |
 
 ---
 
@@ -101,6 +102,18 @@ A collection of classic **Arrays & Strings** problems solved during my DSA revis
 * If no boundaries are found, the array is already sorted.
 * Calculate the required length using the two boundaries.
 
+String Manipulation + Simulation
+
+LC 3794 – Reverse String Prefix
+
+Learning
+
+Created a new string ans to store the result.
+Inserted the first k characters at the beginning using ans.insert(ans.begin(), s[i]).
+This automatically reverses the order of the first k characters.
+Appended the remaining characters using push_back().
+Returned the resulting string.
+
 ---
 
 # Complexity Summary
@@ -114,6 +127,7 @@ A collection of classic **Arrays & Strings** problems solved during my DSA revis
 | LC 2865 | O(n²)           | O(1)             |
 | LC 1961 | O(n+L)          | O(L)             |
 | LC 581  | O(n)            | O(1)             |
+| LC 3794 | O(n²)           | O(n)             |
 
 Where:
 - `n` = number of elements in the input array
