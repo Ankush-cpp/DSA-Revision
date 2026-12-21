@@ -6,19 +6,20 @@ A collection of classic **Backtracking** problems solved during my DSA revision.
 
 ## Problems Solved
 
-| LeetCode | Problem                        | Pattern                     |
-|:--------:|--------------------------------|-----------------------------|
-| 22       | Generate Parentheses           | Constraint Backtracking     |
-| 36       | Valid Sudoku                   | Constraint Validation       |
-| 37       | Sudoku Solver                  | Grid Backtracking           |
-| 39       | Combination Sum                | Take / Not Take             |
-| 40       | Combination Sum II             | Duplicate Handling          |
-| 46       | Permutations                   | Visited Array               |
-| 78       | Subsets                        | Take / Not Take             |
-| 79       | Word Search                    | Grid DFS + Backtracking     |
-| 93       | Restore IP Addresses           | Partition + Validation      |
-| 131      | Palindrome Partitioning        | Partition Backtracking      |
-| 1947     | Maximum Compatibility Score Sum| Backtracking + Permutations |
+| LeetCode | Problem | Pattern |
+|:--------:|---|---|
+| 22 | Generate Parentheses | Constraint Backtracking |
+| 36 | Valid Sudoku | Constraint Validation |
+| 37 | Sudoku Solver | Grid Backtracking |
+| 39 | Combination Sum | Take / Not Take |
+| 40 | Combination Sum II | Duplicate Handling |
+| 46 | Permutations | Visited Array |
+| 78 | Subsets | Take / Not Take |
+| 79 | Word Search | Grid DFS + Backtracking |
+| 93 | Restore IP Addresses | Partition + Validation |
+| 131 | Palindrome Partitioning | Partition Backtracking |
+| 1947 | Maximum Compatibility Score Sum | Backtracking + Permutations |
+| 2698 | Find the Punishment Number of an Integer | Partition + Pruning |
 
 ---
 
@@ -112,6 +113,8 @@ A collection of classic **Backtracking** problems solved during my DSA revision.
 - Recurse.
 - Backtrack on failure.
 
+---
+
 ## 10. Backtracking + Permutations
 - LC 1947 – Maximum Compatibility Score Sum
 
@@ -122,23 +125,40 @@ A collection of classic **Backtracking** problems solved during my DSA revision.
 - Explore all possible student–mentor assignments.
 - Backtrack by unmarking the mentor after the recursive call.
 - Maintain the maximum total compatibility score across all assignments.
+
+---
+
+## 11. Partition + Pruning
+- LC 2698 – Find the Punishment Number of an Integer
+
+**Learning**
+- Convert the square of the number into a string.
+- Divide the string into different possible partitions.
+- Calculate the numeric value of each partition.
+- Use recursion to check whether the sum of partitions equals the original number.
+- Apply pruning when the current partition value exceeds the remaining target.
+- Return true when all digits are processed and the remaining target becomes zero.
+
 ---
 
 # Complexity Summary
 
 | Problem | Time Complexity | Space Complexity |
 |---------|-----------------|------------------|
-| LC 22   | O(4ⁿ / √n)      | O(n)             |
-| LC 36   | O(1) | O(1)     |                  |
-| LC 37   | Exponential     | O(81)            |
-| LC 39   | Exponential     | O(target)        |
-| LC 40   | Exponential     | O(n)             |
-| LC 46   | O(n × n!)       | O(n)             |
-| LC 78   | O(2ⁿ × n)       | O(n)             |
-| LC 79   | O(m × n × 4ᴸ)   | O(L)             |
-| LC 93   | O(3⁴) ≈ O(1)    | O(4)             |
-| LC 131  | O(n × 2ⁿ)       | O(n)             |
-| LC 1947 |O(n!.n.m)        | O(n)             |
+| LC 22 | O(4ⁿ / √n) | O(n) |
+| LC 36 | O(1) | O(1) |
+| LC 37 | Exponential | O(81) |
+| LC 39 | Exponential | O(target) |
+| LC 40 | Exponential | O(n) |
+| LC 46 | O(n × n!) | O(n) |
+| LC 78 | O(2ⁿ × n) | O(n) |
+| LC 79 | O(m × n × 4ᴸ) | O(L) |
+| LC 93 | O(3⁴) ≈ O(1) | O(4) |
+| LC 131 | O(n × 2ⁿ) | O(n) |
+| LC 1947 | O(n! × n × m) | O(n) |
+| LC 2698 | O(n × d × 2ᵈ) | O(d) |
+
+Here, `d` represents the number of digits in `i²` for LC 2698.
 
 ---
 
@@ -154,13 +174,14 @@ A collection of classic **Backtracking** problems solved during my DSA revision.
 - Partition recursion
 - Validation before recursion
 - Visited array technique
+- Partitioning with pruning
 
 ---
 
 # Revision Progress
 
-- **Problems Solved:** **10**
-- **Unique Patterns Covered:** **9**
+- **Problems Solved:** 12
+- **Unique Patterns Covered:** 11
 
 ## Topics Mastered
 
@@ -173,6 +194,8 @@ A collection of classic **Backtracking** problems solved during my DSA revision.
 - Partition + Validation
 - Constraint Validation
 - Grid Constraint Backtracking
+- Backtracking + Permutations
+- Partition + Pruning
 
 ---
 
